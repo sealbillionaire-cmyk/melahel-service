@@ -29,6 +29,7 @@ import workBache from "@/assets/work-bache.jpg";
 import workPackaging from "@/assets/work-packaging.jpg";
 import teamImg from "@/assets/team.jpg";
 import logoAsset from "@/assets/melahel-logo.png.asset.json";
+import cadrePhotoAsset from "@/assets/cadre-photo-sublimation.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -99,6 +100,11 @@ const projects = [
   { src: workTextile, title: "Sérigraphie textile", cat: "Sérigraphie" },
   { src: workObjets, title: "Gobelets & casquettes marqués", cat: "Sérigraphie" },
   { src: workBache, title: "Bâche & marquage publicitaire", cat: "Sérigraphie" },
+  {
+    src: cadrePhotoAsset.url,
+    title: "Cadre photo sublimation « Éclat d'Or »",
+    cat: "Sérigraphie",
+  },
   { src: workMotion, title: "Motion design 3D", cat: "Infographie" },
   { src: heroImg, title: "Direction artistique", cat: "Infographie" },
 ];
