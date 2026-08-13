@@ -28,6 +28,7 @@ import workAffiche from "@/assets/work-affiche.jpg";
 import workBache from "@/assets/work-bache.jpg";
 import workPackaging from "@/assets/work-packaging.jpg";
 import teamImg from "@/assets/team.jpg";
+import logoAsset from "@/assets/melahel-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
