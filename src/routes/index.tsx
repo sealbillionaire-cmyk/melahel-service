@@ -100,6 +100,11 @@ const projects = [
   { src: workTextile, title: "Sérigraphie textile", cat: "Sérigraphie" },
   { src: workObjets, title: "Gobelets & casquettes marqués", cat: "Sérigraphie" },
   { src: workBache, title: "Bâche & marquage publicitaire", cat: "Sérigraphie" },
+  {
+    src: cadrePhotoAsset.url,
+    title: "Cadre photo sublimation « Éclat d'Or »",
+    cat: "Sérigraphie",
+  },
   { src: workMotion, title: "Motion design 3D", cat: "Infographie" },
   { src: heroImg, title: "Direction artistique", cat: "Infographie" },
 ];
