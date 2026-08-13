@@ -450,6 +450,14 @@ function Index() {
 
       <footer className="border-t border-border py-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-5 text-center">
+          <img
+            src={logoAsset.url}
+            alt="Logo MELAHEL SERVICE"
+            loading="lazy"
+            width={72}
+            height={72}
+            className="h-16 w-16 object-contain"
+          />
           <p className="font-display text-sm font-extrabold tracking-[0.25em]">
             MELAHEL<span className="text-gold"> SERVICE</span>
           </p>
