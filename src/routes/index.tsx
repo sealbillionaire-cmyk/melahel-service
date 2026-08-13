@@ -153,8 +153,17 @@ function Index() {
       {/* Nav */}
       <header className="fixed inset-x-0 top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-          <a href="#hero" className="font-display text-sm font-extrabold tracking-[0.25em]">
-            MELAHEL<span className="text-gold"> SERVICE</span>
+          <a href="#hero" className="flex items-center gap-3">
+            <img
+              src={logoAsset.url}
+              alt="Logo MELAHEL SERVICE"
+              width={44}
+              height={44}
+              className="h-10 w-10 object-contain"
+            />
+            <span className="font-display text-sm font-extrabold tracking-[0.25em]">
+              MELAHEL<span className="text-gold"> SERVICE</span>
+            </span>
           </a>
           <nav className="hidden items-center gap-8 text-sm text-muted-foreground md:flex">
             <a href="#services" className="transition-colors hover:text-gold">Services</a>
