@@ -346,7 +346,7 @@ function Index() {
             <div className="mt-10 grid grid-cols-3 gap-6">
               {[
                 { k: "250+", v: "Projets livrés" },
-                { k: "8 ans", v: "D'expérience" },
+                { k: "5 ans", v: "D'expérience" },
                 { k: "98%", v: "Clients satisfaits" },
               ].map((s) => (
                 <div key={s.k}>
