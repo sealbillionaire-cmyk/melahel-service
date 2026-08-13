@@ -18,7 +18,7 @@ import {
 
 import { Reveal } from "@/components/Reveal";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { ADDRESS, EMAIL, PHONE_DISPLAY, WHATSAPP_LINK } from "@/lib/contact";
+import { ADDRESS, EMAIL, PHONE_DISPLAY, PHONE_SECONDARY, WHATSAPP_LINK } from "@/lib/contact";
 import heroImg from "@/assets/hero.jpg";
 import workBranding from "@/assets/work-branding.jpg";
 import workTextile from "@/assets/work-textile.jpg";
@@ -396,6 +396,9 @@ function Index() {
               </a>
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-muted-foreground transition-colors hover:text-gold">
                 <Phone className="h-5 w-5 text-gold" /> {PHONE_DISPLAY} — WhatsApp
+              </a>
+              <a href={`tel:${PHONE_SECONDARY.replace(/\s/g, "")}`} className="flex items-center gap-3 text-muted-foreground transition-colors hover:text-gold">
+                <Phone className="h-5 w-5 text-gold" /> {PHONE_SECONDARY}
               </a>
             </div>
             <div className="mt-8 overflow-hidden rounded-sm border border-border">
