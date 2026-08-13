@@ -447,7 +447,7 @@ function Index() {
       </footer>
 
       {/* Lightbox */}
-      {lightbox !== null && (
+      {lightbox !== null && projects[lightbox] && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-background/95 p-5"
           onClick={() => setLightbox(null)}
@@ -461,16 +461,17 @@ function Index() {
           </button>
           <figure onClick={(e) => e.stopPropagation()} className="max-w-3xl">
             <img
-              src={projects[lightbox].src}
-              alt={projects[lightbox].title}
+              src={projects[lightbox]!.src}
+              alt={projects[lightbox]!.title}
               className="max-h-[75vh] w-full rounded-sm object-contain"
             />
             <figcaption className="mt-4 text-center text-sm text-muted-foreground">
-              {projects[lightbox].title}
+              {projects[lightbox]!.title}
             </figcaption>
           </figure>
         </div>
       )}
+
     </div>
   );
 }
