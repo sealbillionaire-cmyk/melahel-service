@@ -30,6 +30,7 @@ import workPackaging from "@/assets/work-packaging.jpg";
 import teamImg from "@/assets/team.jpg";
 import logoAsset from "@/assets/melahel-logo.png.asset.json";
 import cadrePhotoAsset from "@/assets/cadre-photo-sublimation.png.asset.json";
+import mosaiquePrintAsset from "@/assets/services-print-croix.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -94,6 +95,11 @@ const services = [
 const categories = ["Tous", "Graphisme", "Sérigraphie", "Infographie"] as const;
 
 const projects = [
+  {
+    src: mosaiquePrintAsset.url,
+    title: "Mosaïque Print « Tous vos supports »",
+    cat: "Graphisme",
+  },
   { src: workBranding, title: "Identité visuelle premium", cat: "Graphisme" },
   { src: workAffiche, title: "Affiches & flyers événementiels", cat: "Graphisme" },
   { src: workPackaging, title: "Packaging dorure à chaud", cat: "Graphisme" },
