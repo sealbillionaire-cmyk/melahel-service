@@ -31,6 +31,7 @@ import teamImg from "@/assets/team.jpg";
 import logoAsset from "@/assets/melahel-logo.png.asset.json";
 import cadrePhotoAsset from "@/assets/cadre-photo-sublimation.png.asset.json";
 import mosaiquePrintAsset from "@/assets/services-print-croix.png.asset.json";
+import tiragesPhotoAsset from "@/assets/tirages-photo-toile.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -109,6 +110,11 @@ const projects = [
   {
     src: cadrePhotoAsset.url,
     title: "Cadre photo sublimation « Éclat d'Or »",
+    cat: "Sérigraphie",
+  },
+  {
+    src: tiragesPhotoAsset.url,
+    title: "Tirages photo sur toile « Souvenirs d'Or »",
     cat: "Sérigraphie",
   },
   { src: workMotion, title: "Motion design 3D", cat: "Infographie" },
