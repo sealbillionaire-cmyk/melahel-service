@@ -19,7 +19,7 @@ import {
 import { Reveal } from "@/components/Reveal";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { ADDRESS, EMAIL, PHONE_DISPLAY, PHONE_SECONDARY, WHATSAPP_LINK } from "@/lib/contact";
-import heroImg from "@/assets/hero.jpg";
+import heroImg from "@/assets/hero-melahel.jpg";
 import workBranding from "@/assets/work-branding.jpg";
 import workTextile from "@/assets/work-textile.jpg";
 import workObjets from "@/assets/work-objets.jpg";
