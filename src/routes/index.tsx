@@ -19,7 +19,7 @@ import {
 import { Reveal } from "@/components/Reveal";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { ADDRESS, EMAIL, PHONE_DISPLAY, PHONE_SECONDARY, WHATSAPP_LINK } from "@/lib/contact";
-import heroImg from "@/assets/hero.jpg";
+import heroImg from "@/assets/hero-melahel.jpg";
 import workBranding from "@/assets/work-branding.jpg";
 import workTextile from "@/assets/work-textile.jpg";
 import workObjets from "@/assets/work-objets.jpg";
@@ -202,12 +202,12 @@ function Index() {
       <section id="hero" className="relative flex min-h-screen items-center overflow-hidden">
         <img
           src={heroImg}
-          alt="Univers créatif noir et or de MELAHEL SERVICE"
+          alt="Univers créatif turquoise et corail de MELAHEL SERVICE"
           width={1920}
           height={1088}
-          className="absolute inset-0 h-full w-full object-cover opacity-45"
+          className="absolute inset-0 h-full w-full object-cover opacity-70"
         />
-        <div className="absolute inset-0 bg-linear-to-b from-background via-background/70 to-background" />
+        <div className="absolute inset-0 bg-linear-to-b from-background/70 via-background/80 to-background" />
         <div className="relative mx-auto w-full max-w-6xl px-5 pt-28 pb-20">
           <Reveal>
             <p className="text-xs tracking-[0.4em] text-gold">AGENCE CRÉATIVE · LOMÉ, TOGO</p>
@@ -481,6 +481,17 @@ function Index() {
           </p>
           <p className="text-xs text-muted-foreground">
             Votre image, notre expertise · {ADDRESS}
+          </p>
+          <p className="text-xs text-muted-foreground">
+            Site conçu par{" "}
+            <a
+              href="https://lovable.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-gold transition-opacity hover:opacity-80"
+            >
+              Lovable
+            </a>
           </p>
         </div>
       </footer>
