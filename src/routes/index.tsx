@@ -482,6 +482,17 @@ function Index() {
           <p className="text-xs text-muted-foreground">
             Votre image, notre expertise · {ADDRESS}
           </p>
+          <p className="text-xs text-muted-foreground">
+            Site conçu par{" "}
+            <a
+              href="https://lovable.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-gold transition-opacity hover:opacity-80"
+            >
+              Lovable
+            </a>
+          </p>
         </div>
       </footer>
 
