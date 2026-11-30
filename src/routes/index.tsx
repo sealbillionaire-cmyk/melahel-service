@@ -43,6 +43,8 @@ export const Route = createFileRoute("/")({
           "Agence créative à Lomé, Togo : logo, identité visuelle, sérigraphie textile, objets publicitaires, motion design et montage vidéo. Votre image, notre expertise.",
       },
       { property: "og:title", content: "MELAHEL SERVICE — Votre image, notre expertise" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content:

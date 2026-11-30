@@ -54,7 +54,21 @@ Continue developing this project in the [Lovable editor](https://lovable.dev/pro
 - **Stay in sync**: every change made in Lovable is committed straight to this repository.
 - **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
-## Development
+## Publication automatique sur GitHub Pages
+
+Le workflow `.github/workflows/deploy.yml` publie le site après chaque mise à jour de `main` ou `master`. Il peut aussi être lancé dans **Actions → Deploy to GitHub Pages → Run workflow**.
+
+À effectuer une seule fois avec votre compte :
+
+1. Dans Lovable, ouvrez **Paramètres du projet → Git**, connectez GitHub et créez le dépôt synchronisé si ce n'est pas déjà fait.
+2. Dans ce dépôt GitHub, ouvrez **Settings → Pages** et sélectionnez **GitHub Actions** comme source.
+3. Ouvrez **Actions → Deploy to GitHub Pages → Run workflow**. Après succès, l'adresse du site apparaît dans **Settings → Pages** et dans le déploiement `github-pages`.
+
+Le site est généré en HTML statique avec ses images et styles. Le chemin d'adresse est fourni par GitHub Pages, y compris pour un dépôt `<compte>.github.io`. Le formulaire actuel ouvre l'application de messagerie ; GitHub Pages ne fournit pas de serveur d'envoi d'emails.
+
+Les mises à jour faites dans Lovable seront publiées automatiquement lorsque leurs commits atteignent `main` ou `master` du dépôt connecté. Une branche différente doit être fusionnée dans l'une de ces branches.
+
+## Développement local
 
 Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
