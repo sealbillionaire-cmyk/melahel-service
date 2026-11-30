@@ -28,10 +28,10 @@ import workAffiche from "@/assets/work-affiche.jpg";
 import workBache from "@/assets/work-bache.jpg";
 import workPackaging from "@/assets/work-packaging.jpg";
 import teamImg from "@/assets/team.jpg";
-import logoAsset from "@/assets/melahel-logo.png.asset.json";
-import cadrePhotoAsset from "@/assets/cadre-photo-sublimation.png.asset.json";
-import mosaiquePrintAsset from "@/assets/services-print-croix.png.asset.json";
-import tiragesPhotoAsset from "@/assets/tirages-photo-toile.png.asset.json";
+import logoImg from "@/assets/melahel-logo.png";
+import cadrePhotoImg from "@/assets/cadre-photo-sublimation.png";
+import mosaiquePrintImg from "@/assets/services-print-croix.png";
+import tiragesPhotoImg from "@/assets/tirages-photo-toile.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -99,7 +99,7 @@ const categories = ["Tous", "Graphisme", "Sérigraphie", "Infographie"] as const
 
 const projects = [
   {
-    src: mosaiquePrintAsset.url,
+    src: mosaiquePrintImg,
     title: "Mosaïque Print « Tous vos supports »",
     cat: "Graphisme",
   },
@@ -110,12 +110,12 @@ const projects = [
   { src: workObjets, title: "Gobelets & casquettes marqués", cat: "Sérigraphie" },
   { src: workBache, title: "Bâche & marquage publicitaire", cat: "Sérigraphie" },
   {
-    src: cadrePhotoAsset.url,
+    src: cadrePhotoImg,
     title: "Cadre photo sublimation « Éclat d'Or »",
     cat: "Sérigraphie",
   },
   {
-    src: tiragesPhotoAsset.url,
+    src: tiragesPhotoImg,
     title: "Tirages photo sur toile « Souvenirs d'Or »",
     cat: "Sérigraphie",
   },
@@ -175,7 +175,7 @@ function Index() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
           <a href="#hero" className="flex items-center gap-3">
             <img
-              src={logoAsset.url}
+              src={logoImg}
               alt="Logo MELAHEL SERVICE"
               width={44}
               height={44}
@@ -471,7 +471,7 @@ function Index() {
       <footer className="border-t border-border py-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-5 text-center">
           <img
-            src={logoAsset.url}
+            src={logoImg}
             alt="Logo MELAHEL SERVICE"
             loading="lazy"
             width={72}
