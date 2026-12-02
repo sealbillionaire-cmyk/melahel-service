@@ -11,3 +11,4 @@
 
 - GitHub Pages builds enable explicit prerendering of public routes only and upload the client HTML/assets directory, never the server bundle, because Pages is static hosting.
 - Keep Vite's base URL, TanStack's build/runtime basepath, and public asset URLs aligned so repository-subpath deployments work without affecting the Lovable root URL.
+- Derive sitemap entries from explicit route staticData decisions using the inventory helper; omit lastmod without authoritative page-specific dates to keep discovery accurate.

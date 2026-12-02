@@ -34,6 +34,7 @@ import mosaiquePrintImg from "@/assets/services-print-croix.png";
 import tiragesPhotoImg from "@/assets/tirages-photo-toile.png";
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "MELAHEL SERVICE — Graphisme, Sérigraphie & Infographie à Lomé" },
