@@ -16,3 +16,14 @@ test("sitemap has the public origin and no invented modification timestamp", () 
   assert.ok(xml.includes("<loc>https://melahel-service.lovable.app/</loc>"));
   assert.equal(xml.includes("<lastmod>"), false);
 });
+
+test("GitHub Pages sitemap retains the repository prefix on its public page", () => {
+  const root = createRootRoute({ staticData: { sitemap: false } });
+  const index = createRoute({ getParentRoute: () => root, path: "/", staticData: { sitemap: true } });
+  const router = createRouter({ routeTree: root.addChildren([index]), basepath: "/melahel-service/" });
+  const paths = sitemapStaticPaths(router);
+  assert.deepEqual(paths, ["/melahel-service/"]);
+  const xml = sitemapXML("https://sealbillionaire-cmyk.github.io", paths.map((path) => ({ path })));
+  assert.ok(xml.includes("<loc>https://sealbillionaire-cmyk.github.io/melahel-service/</loc>"));
+  assert.equal(xml.includes("<lastmod>"), false);
+});
