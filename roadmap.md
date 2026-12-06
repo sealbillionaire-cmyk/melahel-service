@@ -11,12 +11,11 @@
 
 - [x] Connecter le compte Google de l'utilisateur.
 - [x] Préparer la preuve de propriété et le plan des pages publiques pour le site Lovable.
-- [ ] Vérifier la publication demandée : au premier contrôle, le site en ligne ne contient pas encore la preuve Google ni le plan des pages.
-- [ ] Valider la propriété Google, ajouter le site et soumettre son plan des pages.
+La finalisation de cette ancienne demande pour l'adresse Lovable est remplacée par la validation de l'adresse GitHub Pages demandée ci-dessous ; l'adresse Lovable n'a pas été validée auprès de Google.
 
 # Google Search Console — GitHub Pages
 
 - [x] Vérifier le compte Google connecté et obtenir la preuve adaptée à l'adresse GitHub Pages.
 - [x] Préparer la preuve Google et l'export du plan des pages avec le préfixe du dépôt.
-- [ ] Publier ces éléments sur GitHub Pages et vérifier leur présence en ligne.
-- [ ] Valider la propriété GitHub Pages, l'ajouter à Google et soumettre son plan des pages.
+- [x] Publier ces éléments sur GitHub Pages et vérifier leur présence en ligne.
+- [x] Valider la propriété GitHub Pages, l'ajouter à Google et soumettre son plan des pages — Google confirme « siteOwner » ; sitemap reçu et en attente de traitement, aucune erreur signalée.
