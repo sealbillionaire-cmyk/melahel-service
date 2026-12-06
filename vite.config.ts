@@ -17,7 +17,7 @@ export default defineConfig({
     router: { basepath: basePath },
     ...(githubPages
       ? {
-          pages: [{ path: "/" }],
+          pages: [{ path: "/" }, { path: "/sitemap.xml", prerender: { outputPath: "/sitemap.xml" } }],
           prerender: { enabled: true, autoStaticPathsDiscovery: false },
         }
       : {}),
