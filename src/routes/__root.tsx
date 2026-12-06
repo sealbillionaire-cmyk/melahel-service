@@ -80,7 +80,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "author", content: "MELAHEL SERVICE" },
-      { name: "google-site-verification", content: "ySHWHSncrKIjMa-IuqIINH9I_1pmitfaB-cBI8Z1QFU" },
+      {
+        name: "google-site-verification",
+        content: import.meta.env.BASE_URL === "/"
+          ? "ySHWHSncrKIjMa-IuqIINH9I_1pmitfaB-cBI8Z1QFU"
+          : "i50e7itLGHFeSGjoZbo4b-w-Vp3KJwfTLRDLD3Ab9J0",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
