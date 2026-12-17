@@ -23,5 +23,5 @@ La finalisation de cette ancienne demande pour l'adresse Lovable est remplacée 
 # Première campagne publicitaire
 
 - [x] Enregistrer l’objectif WhatsApp, la promotion générale de l’agence et la zone souhaitée Togo et pays voisins.
-- [ ] Compléter le brief — en attente du budget, des pays voisins précis et du public visé.
+- [ ] Compléter le brief — en attente des pays voisins précis et du public visé ; estimation de budget passée, poursuivre sans dépenses.
 - [ ] Choisir le canal et préparer la campagne — en attente du brief et des décisions de l’utilisateur ; aucune dépense autorisée.
