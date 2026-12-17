@@ -19,3 +19,9 @@ La finalisation de cette ancienne demande pour l'adresse Lovable est remplacée 
 - [x] Préparer la preuve Google et l'export du plan des pages avec le préfixe du dépôt.
 - [x] Publier ces éléments sur GitHub Pages et vérifier leur présence en ligne.
 - [x] Valider la propriété GitHub Pages, l'ajouter à Google et soumettre son plan des pages — Google confirme « siteOwner » ; sitemap reçu et en attente de traitement, aucune erreur signalée.
+
+# Première campagne publicitaire
+
+- [x] Enregistrer l’objectif WhatsApp, la promotion générale de l’agence et la zone souhaitée Togo et pays voisins.
+- [ ] Compléter le brief — en attente du budget, des pays voisins précis et du public visé.
+- [ ] Choisir le canal et préparer la campagne — en attente du brief et des décisions de l’utilisateur ; aucune dépense autorisée.
